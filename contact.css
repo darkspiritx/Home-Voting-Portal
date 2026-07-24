@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(to right, #0a3d62, #1e90ff);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.header h1 {
+  font-size: 36px;
+}
+
+.header p {
+  margin-top: 10px;
+}
+
+/* Contact Container */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 50px;
+  justify-content: center;
+}
+
+.contact-info,
+.contact-form {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  width: 400px;
+}
+
+.contact-info h2,
+.contact-form h2 {
+  color: #1e90ff;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  margin: 10px 0;
+  font-size: 15px;
+}
+
+/* Form */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  background: #1e90ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #0a3d62;
+}
+
+/* Footer */
+.footer {
+  background: #0a3d62;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Sidebar */
+.sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #1c0a69;
+  overflow-x: hidden;
+  transition: 0.4s;
+  padding-top: 100px;
+  z-index: 1000;
+}
+.sidebar a {
+  padding: 10px 15px;
+  text-decoration: none;
+  font-size: 18px;
+  color: white;
+  display: block;
+}
+.sidebar a:hover {
+  background-color: #2e90eb;
+}
+.closebtn {
+  position: absolute;
+  top: 0;
+  right: 15px;
+  font-size: 30px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Menu icon */
+.menu-icon {
+  font-size: 30px;
+  cursor: pointer;
+  padding: 10px 15px;
+  background: #0a07a0;
+  color: white;
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  border-radius: 5px;
+  z-index: 1100;
+}

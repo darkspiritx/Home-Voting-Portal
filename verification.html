@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Verification | Home Voting Portal</title>
+    <link rel="stylesheet" href="verification.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-content">
+        <img src="https://voters.eci.gov.in/static/media/Portallogo.239672214918b407e9c7d3e4312b8ac4.svg" alt="ECI Logo">
+        <h1>Home Voting Portal</h1>
+    </div>
+</header>
+
+<div class="container">
+    <h2>Voter Identity Verification</h2>
+
+    <div class="camera-box" id="mainCameraBox">
+        <video id="video" autoplay playsinline></video>
+    </div>
+
+    <div class="verification-step" id="step1">
+        <h3>Step 1: Capture ID Document</h3>
+        <div class="method-selector">
+            <label><input type="radio" name="idMethod" value="aadhaar" checked> Aadhaar Card</label>
+            <label><input type="radio" name="idMethod" value="voterid"> Voter ID Card</label>
+        </div>
+        
+        <div class="btn-group">
+            <button type="button" id="captureFrontBtn" class="action-btn">Capture Front Side</button>
+            <button type="button" id="captureBackBtn" class="action-btn">Capture Back Side</button>
+        </div>
+        <p id="scanStatus" class="status-msg"></p>
+        <button id="idNextBtn" class="next-step-btn" style="display:none;">Proceed to Step 2</button>
+    </div>
+
+    <div class="verification-step" id="livePhotoStep" style="display:none;">
+        <h3>Step 2: Live Face Verification</h3>
+        <p style="text-align:center; margin-bottom:10px;">Ensure your face is inside the circle.</p>
+        <button type="button" id="captureFaceBtn" class="action-btn" style="width:100%">Capture My Face</button>
+        <p id="photoStatus" class="status-msg"></p>
+        <button id="photoNextBtn" class="next-step-btn" style="display:none;">Proceed to Step 3</button>
+    </div>
+
+    <div class="verification-step" id="biometricStep" style="display:none;">
+        <h3>Step 3: Biometric Scan</h3>
+        <p>Place your registered finger on the scanner device.</p>
+        <button type="button" id="biometricBtn" class="action-btn">Scan Fingerprint</button>
+        <p id="bioStatus" class="status-msg"></p>
+        <button id="voteNextBtn" class="next-step-btn" style="display:none;">Finish & Go to Ballot</button>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <p>© 2026 Home Voting Portal | Election Commission of India</p>
+</footer>
+
+<script src="verification.js"></script>
+</body>
+</html>

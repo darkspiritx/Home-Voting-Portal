@@ -1,0 +1,47 @@
+/* admin_login.css */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body { background: #0a2339; height: 100vh; display: flex; align-items: center; justify-content: center; }
+
+.login-wrapper { width: 100%; max-width: 400px; padding: 20px; }
+.login-box { background: #ffffff; padding: 40px; border-radius: 15px; box-shadow: 0 15px 35px rgba(0,0,0,0.4); text-align: center; }
+
+.icon-header { font-size: 50px; margin-bottom: 15px; }
+h2 { color: #0a3d62; margin-bottom: 10px; }
+p { color: #666; font-size: 14px; margin-bottom: 25px; }
+
+#adminOtp {
+    width: 100%;
+    padding: 15px;
+    font-size: 28px;
+    text-align: center;
+    letter-spacing: 8px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#adminOtp:focus { border-color: #0a3d62; box-shadow: 0 0 8px rgba(10, 61, 98, 0.2); }
+
+#verifyAdminBtn {
+    width: 100%;
+    padding: 15px;
+    background: #0a3d62;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#verifyAdminBtn:hover:not(:disabled) { background: #1e90ff; }
+#verifyAdminBtn:disabled { background: #ccc; cursor: not-allowed; }
+
+#authStatus { margin-top: 15px; font-weight: 600; }
+.error { color: #d63031; }
+.success { color: #27ae60; }
+
+.back-link { display: block; margin-top: 25px; color: #0a3d62; text-decoration: none; font-size: 13px; }

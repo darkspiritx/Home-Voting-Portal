@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f4f6f9;
+}
+
+.site-header {
+  background: linear-gradient(to right, #0a3d62, #1e90ff);
+  padding: 15px 5%;
+  color: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header-content img { height: 45px; }
+
+.otp-box {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.otp-container {
+  max-width: 400px;
+  width: 100%;
+  padding: 40px 30px;
+  text-align: center;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.otp-container h2 { color: #0a3d62; margin-bottom: 10px; }
+.otp-container p { font-size: 14px; color: #666; margin-bottom: 30px; line-height: 1.5; }
+
+.otp-input {
+  width: 100%;
+  padding: 15px;
+  font-size: 32px;
+  text-align: center;
+  letter-spacing: 15px;
+  font-weight: bold;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.otp-input:focus {
+  border-color: #1e90ff;
+  outline: none;
+  box-shadow: 0 0 8px rgba(30,144,255,0.2);
+}
+
+.resend-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+#timer { color: #d63031; font-weight: bold; }
+#resendText { color: #1e90ff; font-weight: 600; cursor: pointer; }
+.disabled-link { opacity: 0.5; pointer-events: none; color: #888 !important; }
+
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(to right, #0a3d62, #1e90ff);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:disabled { background: #ccc; cursor: not-allowed; }
+
+.back-link {
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+  color: #666;
+  font-size: 13px;
+}
+
+.site-footer {
+  background: #0a3d62;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}

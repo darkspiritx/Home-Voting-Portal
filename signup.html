@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up | Home Voting Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="https://voters.eci.gov.in/static/media/Portallogo.239672214918b407e9c7d3e4312b8ac4.svg">
+  <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-content">
+    <div class="brand">
+      <img src="https://voters.eci.gov.in/static/media/logo.adf400d986c44d75009c068688bad635.svg" alt="ECI Logo">
+      <div class="brand-text">
+        <h1>Voter Registration</h1>
+        <p>Create your account to vote securely</p>
+      </div>
+    </div>
+    <a href="login.html" class="login-link">Login || Already Registered!?</a>
+  </div>
+</header>
+
+<main class="signup-container">
+  <form class="signup-form" id="signupForm" novalidate>
+    <h2>Create Account</h2>
+
+    <label for="fullname">Full Name</label>
+    <input type="text" id="fullname" name="fullname" placeholder="Enter Full Name" required>
+
+    <label for="fathername">Father's Name</label>
+    <input type="text" id="fathername" name="fathername" placeholder="Enter Father's Name" required>
+
+    <label for="mothername">Mother's Name</label>
+    <input type="text" id="mothername" name="mothername" placeholder="Enter Mother's Name" required>
+
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <label for="aadhaar">Aadhaar Number</label>
+    <input type="text" id="aadhaar" name="aadhaar" placeholder="12-digit Aadhaar Number" inputmode="numeric" maxlength="12">
+
+    <label for="voterid">Voter ID Number (Optional)</label>
+    <input type="text" id="voterid" name="voterid" placeholder="Enter Voter ID">
+
+    <label for="mobile">Mobile Number</label>
+    <input type="text" id="mobile" name="mobile" placeholder="10-digit Mobile Number" inputmode="numeric" maxlength="10" required>
+    
+    <a href="face.html">
+    <button type="button">Live Photo Capture</button>
+
+    </a>
+    
+    <p class="note">
+      ⚠ Either <strong>Aadhaar Number</strong> or <strong>Voter ID</strong> is mandatory
+    </p>
+
+    
+
+    <button type="submit" id="submitBtn">RIGSTER AS VOTER </button>
+
+  </form>
+</main>
+
+<footer class="site-footer">
+  <p>© 2026 Home Voting Portal | All Rights Reserved</p>
+</footer>
+
+<script src="signup.js"></script>
+</body>
+</html>

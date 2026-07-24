@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Select Candidate | Home Voting Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="https://voters.eci.gov.in/static/media/Portallogo.239672214918b407e9c7d3e4312b8ac4.svg">
+  <link rel="stylesheet" href="party.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-content">
+    <h1>Cast Your Vote</h1>
+    <p>Secure & Confidential Digital Voting</p>
+  </div>
+</header>
+
+<main class="container">
+  <h2>Select Your Candidate</h2>
+
+  <form id="partyForm">
+    <div class="candidates">
+      
+      <label class="card">
+        <input type="radio" name="party" value="BJP" required>
+        <div class="logo-container">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/BJP_flag.svg" alt="BJP" class="party-logo">
+        </div>
+        <span>BJP – Bharatiya Janata Party</span>
+      </label>
+
+      <label class="card">
+        <input type="radio" name="party" value="INC">
+        <div class="logo-container">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Indian_National_Congress_hand_logo.svg" alt="INC" class="party-logo">
+        </div>
+        <span>INC – Indian National Congress</span>
+      </label>
+
+      <label class="card">
+        <input type="radio" name="party" value="AAP">
+        <div class="logo-container">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Aam_Aadmi_Party_logo_%28English%29.svg" alt="AAP" class="party-logo">
+        </div>
+        <span>AAP – Aam Aadmi Party</span>
+      </label>
+
+      <label class="card">
+        <input type="radio" name="party" value="BSP">
+        <div class="logo-container">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/BSP_Flag.svg" alt="BSP" class="party-logo">
+        </div>
+        <span>BSP – Bahujan Samaj Party</span>
+      </label>
+
+      <label class="card">
+        <input type="radio" name="party" value="NOTA">
+        <div class="logo-container">
+          <img src="https://voters.eci.gov.in/static/media/Portallogo.239672214918b407e9c7d3e4312b8ac4.svg" alt="NOTA" class="party-logo">
+        </div>
+        <span><strong>NOTA</strong> – None of the Above</span>
+      </label>
+
+    </div>
+
+    <button type="submit" id="nextBtn" disabled>Vote Now</button>
+  </form>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Home Voting Portal | All Rights Reserved</p>
+</footer>
+
+<script src="party.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+body { display: flex; flex-direction: column; min-height: 100vh; background: #f4f6f9; }
+
+/* Header & Logout Button */
+.site-header { background: linear-gradient(to right, #0b2436, #1b82e9); padding: 15px 5%; color: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+.header-content { display: flex; align-items: center; justify-content: space-between; max-width: 1200px; margin: 0 auto; width: 100%; }
+.header-left { display: flex; align-items: center; gap: 15px; }
+.header-left img { height: 45px; }
+
+.logout-link {
+  color: white; text-decoration: none; font-weight: 600; padding: 8px 20px;
+  background: rgba(255, 255, 255, 0.1); border: 1.5px solid rgba(255, 255, 255, 0.7);
+  border-radius: 6px; transition: all 0.3s ease;
+}
+.logout-link:hover { background: #ff4d4d; border-color: #ff4d4d; box-shadow: 0 4px 12px rgba(255, 77, 77, 0.3); }
+
+/* OTP Box */
+.otp-box { flex: 1; display: flex; justify-content: center; align-items: center; padding: 20px; }
+.otp-container { max-width: 400px; width: 100%; padding: 40px 30px; text-align: center; background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+.otp-input { width: 100%; padding: 15px; font-size: 32px; text-align: center; letter-spacing: 12px; font-weight: bold; border: 2px solid #ddd; border-radius: 10px; margin-bottom: 20px; }
+.otp-input:focus { border-color: #1e90ff; outline: none; }
+
+.resend-row { display: flex; justify-content: space-between; margin-bottom: 30px; font-size: 14px; }
+#timer { color: #e90b0b; font-weight: bold; }
+#resendText { color: #1e90ff; font-weight: 600; cursor: pointer; text-decoration: underline; }
+.disabled-link { opacity: 0.5; pointer-events: none; color: #888 !important; text-decoration: none !important; }
+
+.submit-btn { width: 100%; padding: 15px; background: linear-gradient(to right, #051724, #1e90ff); color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: 600; cursor: pointer; transition: 0.3s; }
+.submit-btn:disabled { background: #ccc; cursor: not-allowed; }
+
+/* Modal Styling */
+.modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); backdrop-filter: blur(5px); align-items: center; justify-content: center; }
+.modal-content { background: white; padding: 40px; border-radius: 20px; text-align: center; max-width: 400px; width: 90%; animation: slideDown 0.4s ease-out; margin: 10% auto; }
+@keyframes slideDown { from { transform: translateY(-50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+.success-icon { font-size: 50px; margin-bottom: 10px; }
+
+.site-footer { background: #0e5080; color: #fff; text-align: center; padding: 15px; font-size: 13px; }

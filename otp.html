@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OTP Verification | Home Voting Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="https://voters.eci.gov.in/static/media/Portallogo.239672214918b407e9c7d3e4312b8ac4.svg">
+  <link rel="stylesheet" href="otp.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-content">
+      <img src="https://voters.eci.gov.in/static/media/Portallogo.239672214918b407e9c7d3e4312b8ac4.svg" alt="ECI Logo">
+      <h1>Home Voting Portal</h1>
+    </div>
+  </header>
+
+  <section class="otp-box">
+    <div class="otp-container">
+      <h2>OTP Verification</h2>
+      <p>Enter the 6-digit code sent to <br><strong id="displayMobile">+91-XXXXXXXXXX</strong></p>
+
+      <form id="otpForm">
+        <input
+          type="text"
+          id="otp"
+          class="otp-input"
+          placeholder="000000"
+          maxlength="6"
+          inputmode="numeric"
+          autocomplete="off"
+          required
+        >
+
+        <div class="resend-row">
+          <span id="timer">00:30</span>
+          <span id="resendText" style="cursor: pointer; color: gray; text-decoration: underline;" class="disabled-link">Resend OTP</span>
+        </div>
+
+        <button type="submit" id="submitBtn" class="submit-btn">
+          Verify & Proceed
+        </button>
+      </form>
+      <a href="signup.html" class="back-link">← Change Details</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>© 2026 Home Voting Portal | Election Commission of India</p>
+  </footer>
+
+  <script src="otp.js"></script>
+</body>
+</html>

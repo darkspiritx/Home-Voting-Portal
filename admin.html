@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard | Home Voting Portal</title>
+    <link rel="stylesheet" href="admin.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="admin-wrapper">
+    <nav class="sidebar">
+        <h2>Admin Panel</h2>
+        <ul>
+            <li class="active">Dashboard</li>
+            <li>Manage Users</li>
+            <li>Vote Analytics</li>
+            <li>Settings</li>
+            <li class="logout">Logout</li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <header>
+            <h1>Voting Statistics Overview</h1>
+            <p id="currentDate"></p>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Registered</h3>
+                <p id="totalUsers">0</p>
+            </div>
+            <div class="stat-card voted">
+                <h3>Votes Cast</h3>
+                <p id="votedCount">0</p>
+            </div>
+            <div class="stat-card pending">
+                <h3>Pending Votes</h3>
+                <p id="pendingCount">0</p>
+            </div>
+        </div>
+
+        <div class="analytics-section">
+            <div class="chart-box">
+                <h3>Party-wise Distribution</h3>
+                <canvas id="adminChart"></canvas>
+            </div>
+            
+            <div class="user-list">
+                <h3>Voter Status Logs</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Mobile</th>
+                            <th>Status</th>
+                            <th>Identity Verified</th>
+                        </tr>
+                    </thead>
+                    <tbody id="voterTableBody">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

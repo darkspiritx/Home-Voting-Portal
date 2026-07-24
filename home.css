@@ -1,0 +1,213 @@
+/* =========================
+   Global
+========================= */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+
+  background-image: url("voteimg.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   Sidebar
+========================= */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 0;
+  padding-top: 100px;
+
+  background-color: #1c0a69;
+  overflow-x: hidden;
+  transition: width 0.4s ease;
+  z-index: 1000;
+}
+
+.sidebar a {
+  display: block;
+  padding: 10px 15px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.sidebar a:hover {
+  background-color: #2e90eb;
+}
+
+.closebtn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 30px;
+  cursor: pointer;
+  color: #fff;
+}
+
+/* =========================
+   Menu Icon
+========================= */
+.menu-icon {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 1100;
+
+  font-size: 30px;
+  padding: 10px 15px;
+  cursor: pointer;
+
+  background: #0a07a0;
+  color: #fff;
+  border-radius: 5px;
+}
+
+/* =========================
+   Header
+========================= */
+.header {
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+
+  background-color: #1c0a69;
+  color: #fff;
+  font-size: 28px;
+  font-weight: bold;
+
+  border-bottom: 4px solid rgb(1, 221, 250);
+}
+
+.header img {
+  height: 40px;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+/* =========================
+   Main Container
+========================= */
+.container {
+  flex: 1;
+  min-height: 80vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 60px 20px;
+}
+
+/* =========================
+   Category Box (Glass Effect)
+========================= */
+.category-box {
+  max-width: 420px;
+  width: 100%;
+  padding: 40px 30px;
+
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* =========================
+   Text
+========================= */
+.info-text {
+  margin-bottom: 25px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #eb4f07;
+}
+
+/* =========================
+   Buttons
+========================= */
+.option-btn {
+  display: block;
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: linear-gradient(to right, #0a3d62, #1e90ff);
+  color: #fff;
+
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.option-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(30, 144, 255, 0.5);
+}
+
+/* Anchor styled as button */
+.btn-link {
+  text-decoration: none;
+}
+
+/* =========================
+   Footer
+========================= */
+footer {
+  background-color: #f1f1f1;
+  padding: 20px 0;
+  text-align: center;
+  border-top: 2px solid #ccc;
+}
+
+.footer-links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.social-icons img {
+  width: 35px;
+  margin: 0 8px;
+}
+/* Sidebar में Admin Login को अलग दिखाना */
+.sidebar a[href="admin_login.html"] {
+  margin-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffcc00; /* गोल्ड/येलो कलर ताकि अलग दिखे */
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 16px;
+}
+
+.sidebar a[href="admin_login.html"]:hover {
+  background-color: rgba(255, 204, 0, 0.2);
+  color: #fff;
+}

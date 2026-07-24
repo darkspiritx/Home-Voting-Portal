@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | Home Voting Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="https://voters.eci.gov.in/static/media/Portallogo.239672214918b407e9c7d3e4312b8ac4.svg">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-content">
+    <h1>Voter Login</h1>
+    <p>Log in to your account to vote securely.</p>
+  </div>
+</header>
+
+<section class="login-container">
+  <form class="login-form" id="loginForm" novalidate>
+    <h2>Login</h2>
+
+    <label for="aadhaar">Aadhaar Number</label>
+    <input type="text" id="aadhaar" name="aadhaar" placeholder="12-digit Aadhaar" maxlength="12" inputmode="numeric">
+
+    <label for="voterid">Voter ID (Optional)</label>
+    <input type="text" id="voterid" name="voterid" placeholder="Enter Voter ID">
+
+    <label for="mobile">Mobile Number</label>
+    <input type="text" id="mobile" name="mobile" placeholder="10-digit Mobile Number" maxlength="10" inputmode="numeric" required>
+
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <p class="note">⚠ Aadhaar Number <strong>OR</strong> Voter ID is mandatory</p>
+
+    <button type="submit" id="loginBtn">Login</button>
+    
+    <div style="text-align: center; margin-top: 15px;">
+      <a href="signup.html" class="signup-link">Don't have an account? Sign Up</a>
+    </div>
+  </form>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Home Voting Portal | All Rights Reserved</p>
+</footer>
+
+<script src="login.js"></script>
+</body>
+</html>

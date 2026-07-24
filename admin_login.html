@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Secure Portal</title>
+    <link rel="icon" type="image/png" href="https://voters.eci.gov.in/static/media/Portallogo.239672214918b407e9c7d3e4312b8ac4.svg">
+    <link rel="stylesheet" href="admin_login.css">
+</head>
+<body>
+
+<div class="auth-container">
+    <div class="auth-card">
+        <div class="logo-area">
+            <img src="https://voters.eci.gov.in/static/media/Portallogo.239672214918b407e9c7d3e4312b8ac4.svg" alt="ECI">
+        </div>
+        <h2>Admin Authentication</h2>
+        <p>Enter official credentials to access the dashboard</p>
+
+        <form id="adminLoginForm">
+            <div class="input-group">
+                <label>Mobile Number</label>
+                <input type="text" id="adminMob" placeholder="Enter Mobile No." required>
+            </div>
+
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" id="adminEmail" placeholder="Enter Official Email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" id="adminPass" placeholder="••••••••" required>
+            </div>
+
+            <button type="submit" id="loginBtn">Login to Dashboard</button>
+        </form>
+        <p id="errorMsg" class="error-msg"></p>
+    </div>
+</div>
+
+<script src="admin_login.js"></script>
+</body>
+</html>

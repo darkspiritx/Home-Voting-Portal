@@ -1,0 +1,173 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-image: url('Doc1_page-0001.jpg'); /* SAME BG */
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* SAME HEADER */
+.header {
+  width: 100%;
+  padding: 20px;
+  background-color: #1c0a69;
+  color: white;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  border-bottom: 4px solid rgb(1, 221, 250);
+}
+.header img {
+  height: 40px;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+/* SAME CONTAINER */
+.container {
+  flex: 1;
+  max-width: 900px;
+  margin: 40px auto;
+  background: rgba(255,255,255,0.9);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+/* HEADINGS */
+.container h2 {
+  color: #1c0a69;
+  margin-top: 25px;
+}
+
+/* TEXT */
+.container p,
+.container li {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* NOTE / DISCLAIMER */
+.note {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #e7f3ff;
+  border-left: 6px solid #2e90eb;
+  border-radius: 5px;
+}
+
+/* SAME BUTTON STYLE */
+.option-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 30px;
+  font-size: 18px;
+  background-color: #2196F3;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.option-btn:hover {
+  background-color: #0b7dda;
+}
+
+/* SAME FOOTER */
+footer {
+  background-color: #f1f1f1;
+  padding: 15px;
+  text-align: center;
+  border-top: 2px solid #ccc;
+}
+/* Sidebar */
+.sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #2870db;
+  overflow-x: hidden;
+  transition: 0.4s;
+  padding-top: 100px;
+  z-index: 1000;
+}
+.sidebar a {
+  padding: 10px 15px;
+  text-decoration: none;
+  font-size: 18px;
+  color: white;
+  display: block;
+}
+.sidebar a:hover {
+  background-color: #2e90eb;
+}
+.closebtn {
+  position: absolute;
+  top: 0;
+  right: 15px;
+  font-size: 30px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Menu icon */
+.menu-icon {
+  font-size: 30px;
+  cursor: pointer;
+  padding: 10px 15px;
+  background: #0a07a0;
+  color: white;
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  border-radius: 5px;
+  z-index: 1100;
+}
+/* Sidebar */
+.sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #1c0a69;
+  overflow-x: hidden;
+  transition: 0.4s;
+  padding-top: 100px;
+  z-index: 1000;
+}
+.sidebar a {
+  padding: 10px 15px;
+  text-decoration: none;
+  font-size: 18px;
+  color: white;
+  display: block;
+}
+.sidebar a:hover {
+  background-color: #2e90eb;
+}
+.closebtn {
+  position: absolute;
+  top: 0;
+  right: 15px;
+  font-size: 30px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Menu icon */
+.menu-icon {
+  font-size: 30px;
+  cursor: pointer;
+  padding: 10px 15px;
+  background: #0a07a0;
+  color: white;
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  border-radius: 5px;
+  z-index: 1100;
+}

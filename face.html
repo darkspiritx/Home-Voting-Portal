@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <title>Live Photo Captuer | Home Voting Portal</title>
+    <link rel="icon" type="image/png" href="https://voters.eci.gov.in/static/media/Portallogo.239672214918b407e9c7d3e4312b8ac4.svg">
+    <link rel="stylesheet" href="face.css">
+</head>
+<header class="header">
+    <div class="header-content">
+        <img src="https://voters.eci.gov.in/static/media/Portallogo.239672214918b407e9c7d3e4312b8ac4.svg" alt="ECI Logo">
+        <h1>Home Voting Portal</h1>
+    </div>
+</header>
+<body>
+
+<div class="capture-container">
+    <h2>Face Verification</h2>
+    <p>Please align your face in the circle</p>
+    
+    <div id="camera-border" class="camera-wrapper">
+        <video id="video" autoplay playsinline></video>
+    </div>
+    
+    <div id="status-text">Detecting face...</div>
+    <button id="captureBtn" class="btn-capture" disabled>Capture & Proceed</button>
+</div>
+<footer class="site-footer">
+    <p>© 2026 Home Voting Portal | Election Commission of India</p>
+</footer>
+<canvas id="canvas" style="display:none;"></canvas>
+
+<script src="face.js"></script>
+</body>
+</html>
